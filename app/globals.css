@@ -15,3 +15,57 @@
 @media(max-width:1050px){.nav-links{gap:14px}.nav-links a{font-size:9px}.story-section{gap:6%}.gather-row{grid-template-columns:110px 1.2fr 1fr 1.2fr 25px;gap:12px}.worship-section{gap:5%}}
 @media(max-width:760px){.topline{padding:0 17px;font-size:6px;letter-spacing:.7px}.topline-right{display:none}.masthead{height:70px;padding:0 17px}.identity b{font-size:13px}.identity-symbol{width:38px;height:38px}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);padding:20px 24px 26px;box-shadow:0 15px 25px #10231f20;flex-direction:column;gap:18px}.nav-links.is-open{display:flex}.nav-links a{font-size:12px}.mast-actions{gap:10px}.mast-visit{display:none}.mobile-menu{display:grid;place-items:center}.cover{height:700px;min-height:0}.cover-photo{background-position:58% center}.cover-overlay{background:linear-gradient(90deg,#10271ff2,#10271fa6 90%),linear-gradient(0deg,#10271f99,transparent 50%)}.cover-inner{padding:110px 25px 70px}.cover h1{font-size:clamp(59px,14vw,82px);letter-spacing:-2px;margin:26px 0 20px}.cover-copy>p{font-size:12px;max-width:340px}.cover-index{display:none}.cover-caption{margin-top:54px;font-size:7px}.cover-bottom{padding:15px 18px;font-size:6px;letter-spacing:1px}.verse-band{padding:25px 22px;gap:14px}.verse-cross{width:43px;height:43px}.verse-words p{font-size:16px;line-height:1.4}.verse-band>b{display:none}.story-section{padding:75px 22px;grid-template-columns:1fr;gap:43px}.story-visual{padding-left:22px;padding-bottom:26px}.story-visual img{height:355px}.story-stamp{width:82px;height:82px;transform:translateX(-20%);top:20px}.story-stamp span{font-size:6px}.story-copy h2,.section-top h2,.prayer-content h2,.visit-copy h2{font-size:42px}.story-stat{margin-top:35px}.messages-section,.gather-section,.team-section{padding:75px 22px}.section-top{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:28px}.section-top>.under-link{margin-top:0}.talk-grid{grid-template-columns:1fr;gap:15px}.talk-image,.talk-featured .talk-image{height:230px}.talk-body{padding:18px}.worship-section{grid-template-columns:1fr;padding:75px 22px;gap:38px}.worship-content h2{font-size:48px}.sound-wave{margin-top:30px}.playlist{padding:23px 19px}.gather-section .section-top{gap:25px}.filter-tabs{gap:4px}.filter-tabs button{padding:9px 10px;font-size:6px}.gather-row{grid-template-columns:65px 1fr 25px;gap:9px;padding:18px 4px}.gather-date{display:block}.gather-date b{display:block;font-size:22px}.gather-date span{font-size:6px}.gather-title h3{font-size:17px}.gather-detail{grid-column:2;font-size:8px}.gather-row>a{grid-column:3;grid-row:1 / span 3}.prayer-section{grid-template-columns:1fr}.prayer-image{min-height:340px}.prayer-image-quote{bottom:28px;left:25px}.prayer-image-quote p{font-size:25px}.prayer-content{padding:65px 24px}.team-heading h2{font-size:41px}.ministry-grid{grid-template-columns:1fr 1fr;gap:9px;margin-top:35px}.ministry-grid article{padding:19px 14px}.ministry-icon{margin-bottom:17px}.ministry-grid h3{font-size:16px}.visit-section{grid-template-columns:1fr}.visit-photo{min-height:300px}.visit-copy{padding:65px 24px}.footer{padding:33px 20px 17px}.footer-top{align-items:flex-start;flex-wrap:wrap;gap:16px}.footer-top>p{width:100%;order:3;margin:0}.social-links{margin-left:auto}.footer-bottom{flex-direction:column;gap:9px}.footer-sample{line-height:1.5}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Refined editorial finish */
+::selection{background:var(--lime);color:var(--deep)}
+.masthead{box-shadow:0 8px 24px #152c2410;backdrop-filter:blur(14px)}
+.identity{flex-shrink:0}
+.identity b{letter-spacing:1.35px}
+.identity b span{margin-left:3px}
+.nav-links a{font-size:10px;letter-spacing:.25px}
+.cover{min-height:660px}
+.cover-photo{background-position:center 38%;will-change:transform}
+.cover-overlay{background:linear-gradient(90deg,rgba(8,27,21,.96) 0%,rgba(13,38,29,.82) 43%,rgba(13,38,29,.18) 100%),linear-gradient(0deg,rgba(8,23,19,.72),transparent 42%)}
+.cover h1{max-width:820px;text-wrap:balance;text-shadow:0 8px 35px #0002}
+.cover-copy>p{font-size:15px;max-width:500px}
+.btn{min-height:52px;letter-spacing:.25px}
+.verse-band{padding-top:36px;padding-bottom:36px}
+.story-visual img,.prayer-image>img,.talk-image img{transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .6s}
+.story-visual:hover img{transform:scale(1.025);filter:saturate(.95)}
+.story-copy h2,.section-top h2,.worship-content h2,.prayer-content h2,.team-heading h2,.visit-copy h2{line-height:1.06;text-wrap:balance}
+.messages-section{background:linear-gradient(180deg,#f3f0e7 0%,#f8f6ef 100%)}
+.talk-card{border:1px solid #e9e7dc;box-shadow:0 8px 28px #1b30230a}
+.talk-image button{width:48px;height:48px;transition:transform .2s,background .2s}
+.talk-image button:hover{transform:scale(1.08)}
+.worship-section{background-color:#142d25}
+.playlist{border:1px solid #ffffff50}
+.song-row:focus-visible,.filter-tabs button:focus-visible,.btn:focus-visible,.masthead a:focus-visible,.nav-links a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.filter-tabs button{border-radius:2px;transition:background .2s,color .2s,border-color .2s}
+.gather-row{transition:background .25s,padding .25s}
+.gather-row:hover{padding-left:20px}
+.prayer-content input,.prayer-content textarea{font-size:13px;line-height:1.6;border-radius:2px}
+.prayer-content input:focus,.prayer-content textarea:focus{box-shadow:0 0 0 3px #9eaa6a25}
+.ministry-grid article{box-shadow:0 8px 25px #1b302308}
+.ministry-grid article:hover{box-shadow:0 18px 38px #1b302318}
+.visit-section{background:radial-gradient(circle at 80% 20%,#28483a 0%,var(--deep) 58%)}
+.visit-photo{position:relative}
+.visit-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 65%,#10231f55)}
+.footer{background:linear-gradient(135deg,#0c1d19,#142d25)}
+@media(min-width:1200px){.cover-inner{padding-top:125px}.story-section,.messages-section,.gather-section,.team-section{padding-left:max(9%,calc((100vw - 1240px)/2));padding-right:max(9%,calc((100vw - 1240px)/2))}}
+@media(max-width:760px){
+ .cover{height:690px}
+ .cover-inner{padding-top:100px}
+ .cover h1{font-size:clamp(56px,13.5vw,78px);line-height:1.02}
+ .cover-copy>p{font-size:13px}
+ .verse-band{align-items:flex-start}
+ .verse-words p{line-height:1.5}
+ .gather-row:hover{padding-left:4px}
+ .story-visual:hover img{transform:none}
+}
+@media(prefers-reduced-motion:no-preference){
+ .verse-cross{animation:softPulse 4s ease-in-out infinite}
+ .story-stamp{animation:stampFloat 6s ease-in-out infinite}
+}
+@keyframes softPulse{0%,100%{box-shadow:0 0 0 0 #45532b00}50%{box-shadow:0 0 0 8px #45532b0b}}
+@keyframes stampFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
